@@ -4,9 +4,11 @@
 
 ## Tiago Rodrigues
 
-**Estudante de Física | Computação Quântica | Python**
+**Desenvolvedor de Software · Estudante de Física**
 <br/>
-<sub><i>Physics Student | Quantum Computing | Python</i></sub>
+<sub><i>Software Developer · Physics Student</i></sub>
+<br/>
+<sub>Computação Quântica · Python · <i>Quantum Computing</i></sub>
 
 <br/>
 

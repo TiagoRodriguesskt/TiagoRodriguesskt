@@ -31,9 +31,9 @@ cards:
     title: Sobre mim · About me
     headline: "Olá, sou o *Tiago*"
     lines:
-      - "Estudante de *Física* e *Matemática*"
+      - "Desenvolvedor de *Software* · Estudante de *Física*"
       - "*Computação Quântica* · *Física Computacional*"
-      - "Physics student · Quantum Computing · Python"
+      - "Software Developer · Physics Student · Python"
     facts:
       Stack: Python, NumPy, Qiskit, LaTeX
       Foco: Simulações e análise de dados
